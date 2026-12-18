@@ -112,7 +112,7 @@ thunder_eggs_dict = {
     "Ship Rex - Find 5 Bilbies":
         LocData(0x08750111, "Ship Rex - Beyond Gate", level=Ty1LevelCode.A3),
     "Ship Rex - Race Rex":
-        LocData(0x08750112, "Ship Rex", level=Ty1LevelCode.A3),
+        LocData(0x08750112, "Ship Rex - Beyond Gate", level=Ty1LevelCode.A3),
     "Ship Rex - Where's Elle?":
         LocData(0x08750113, "Ship Rex - Beyond Gate", level=Ty1LevelCode.A3),
     "Ship Rex - Aurora's Kids":
